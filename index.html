@@ -9,15 +9,10 @@
   <body>
     <header>
       <nav class="nav">
-        <a href="#Home" class="logo">
-          <h1>Color<span>Toolkit</span></h1>
-        </a>
+        <a href="#Home" class="logo">Color<span>Toolkit</span></a>
         <ul class="nav-links">
           <li><a href="#Home">Home</a></li>
-          <li><a href="#About">About</a></li>
-          <li><a href="#Options">Options</a></li>
           <li><a href="#Palettes">Palettes</a></li>
-          <li><a href="#UserChoice">User's Choice</a></li>
         </ul>
       </nav>
     </header>
@@ -108,15 +103,52 @@
 
       <section id="Palettes">
         <div class="palette-content">
-          <h1>My Palette</h1>
+          <h2>My Palette</h2>
           <p>Create your own collection of colors.</p>
-          <div class="color-picker">
-            <h2>Choose Your Color</h2>
-            <input type="color" id="color-input" value="#168B83" />
-            <div class="color-preview">
-              <h3>Color-Preview</h3>
-              <div id="preview-box"></div>
+        </div>
+        <div class="color-picker">
+          <h2>Choose Your Color</h2>
+          <input type="color" id="color-input" value="#168B83" />
+          <div class="color-preview">
+            <h3>Color-Preview</h3>
+            <div id="preview-box"></div>
+          </div>
+
+          <div class="color-values">
+            <div class="color-value">
+              <span>HEX</span>
+              <div class="value-actions">
+                <span id="hex-value">#168B83</span>
+                <button class="copy-btn" data-copy="hex" type="button">
+                  Copy
+                </button>
+              </div>
             </div>
+            <div class="color-value">
+              <span>RGB</span>
+              <div class="value-actions">
+                <span id="rgb-value">rgb(22, 139, 131)</span>
+                <button class="copy-btn" data-copy="rgb" type="button">
+                  Copy
+                </button>
+              </div>
+            </div>
+            <div class="color-value">
+              <span>HSL</span>
+              <div class="value-actions">
+                <span id="hsl-value">hsl(176, 73%, 32%)</span>
+                <button class="copy-btn" data-copy="hsl" type="button">
+                  Copy
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button id="add-color-btn" type="button">Add to My Palette</button>
+          <p id="palette-message" aria-live="polite"></p>
+          <div class="my-colors">
+            <h2>My Saved Colors</h2>
+            <div id="saved-colors" class="saved-colors"></div>
           </div>
         </div>
       </section>

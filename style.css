@@ -83,20 +83,23 @@ section {
 }
 
 /*Home*/
-.home-content {
+.home-content,
+.palette-content{
     max-width: 900px;
     margin: 0 auto;
     text-align: center;
 }
 
-.home-content h1 {
+.home-content h1,
+.palette-content h1 {
     font-size: 3rem;
     font-weight: 700;
     color: var(--text-primary);
     letter-spacing: 1px;
 }
 
-.home-content p {
+.home-content p,
+.palette-content p {
     font-size: 1.1rem;
     color: var(--text-secondary);
     line-height: 1.7;
@@ -167,6 +170,32 @@ section {
     background: rgba(0, 0, 0, 0.45);
     padding: 3px;
     border-radius: 4px;
+}
+
+/*Color-picker*/
+.color-picker{
+    margin-top:40px;
+    text-align:center;
+}
+#color-input{
+    width:200px;
+    height:200px;
+    border:none;
+    cursor:pointer;
+    background:transparent;
+}
+
+/* Color Preview */
+.color-preview {
+    margin-top: 30px;
+}
+#preview-box {
+    width: 180px;
+    height: 120px;
+    background-color: #168B83;
+    border-radius: 15px;
+    margin: 15px auto;
+    cursor:pointer;
 }
 
 /* Footer */
